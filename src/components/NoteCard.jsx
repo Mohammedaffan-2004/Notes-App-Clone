@@ -6,7 +6,7 @@ import { RiContactsLine } from "react-icons/ri";
 import { HiOutlineArchiveBoxArrowDown } from "react-icons/hi2";
 import { GoTrash } from "react-icons/go";
 import { MdMoreVert } from "react-icons/md";
-import ColorPalette from "./ColorPalette";
+import ColorPalette from "./colorPalette";
 
 const useOnClickOutside = (ref, handler) => {
   useEffect(() => {
