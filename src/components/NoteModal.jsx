@@ -1,6 +1,6 @@
 import React, { useState, useContext, useEffect, useRef } from "react";
 import { NotesContext } from "../context/NotesContext";
-import ColorPalette from "./ColorPalette";
+import ColorPalette from "./colorPalette";
 import { BsPin, BsBell } from "react-icons/bs";
 import { IoColorPaletteOutline } from "react-icons/io5";
 import { HiOutlineArchiveBoxArrowDown } from "react-icons/hi2";
